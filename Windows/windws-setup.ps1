@@ -52,6 +52,3 @@ winget install --force --silent`
 # Configure Git
 git config --global user.name "Kevin Kretz"
 git config --global user.email "kkretz17@gmail.com"
-
-# Disable services
-Get-Service -Name "BTAGService", "bthserv", "MapsBroker", "lfsvc", "lltdsvc", "MSiSCSI", "wercplsupport", "LanmanServer", "WerSvc", "Wecsvc", "icssvc" | Set-Service -StartupType Disabled
