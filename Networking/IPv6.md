@@ -26,3 +26,24 @@ FF::1::1 (Wrong)
 |1|ICMPv6| Information, error reporting, diagnostics|
 |6|TCPv6| Cares if packets successfully arrive to destination|
 |17| UDPv6| Does NOT care if packets arrive, sends as quickly as possible|
+
+## Ways to assign IPv6 addressess
+**Static** - fixed address entered manually \
+**SLAAC** - Stateless Address Autoconfiguration (host generates itself) \
+**DHCPv6** - Dynamic host configuration protocol (assigned by a central server
+
+## Scopes and special addresses
+**Global** - everything (e.g. the whole internet) \
+**Unique Local** - everything in our LAN (behind our gateway) \
+**Link Local** - will never be routed, must be on the same subnet
+
+|Range|Purpose|
+|:---|:---|
+|::1/128|Loopback address (localhost)|
+|::/128|unspecified address|
+|2000::/3|GLOBAL unicast (internet)|
+|FC00::/7|Unique-local (LAN)|
+|FE80::/10|Link-Local Unicast (same switch)|
+
+Always use the smallest possible scope for communication \
+A host can have multiple addresses in different scopes
