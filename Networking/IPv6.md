@@ -19,3 +19,10 @@ FF::1:0:0:1 (Correct)
 FF:0:0:0:1::1 (Correct)
 FF::1::1 (Wrong)
 ```
+
+## Protocols
+|Number|Protocol|Purpose|
+|:---|:---:|:---|
+|1|ICMPv6| Information, error reporting, diagnostics|
+|6|TCPv6| Cares if packets successfully arrive to destination|
+|17| UDPv6| Does NOT care if packets arrive, sends as quickly as possible|
